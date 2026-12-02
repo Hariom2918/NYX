@@ -5,7 +5,7 @@ const path = require('path');
 
 async function main() {
   const client = new Client({
-    connectionString: 'postgresql://postgres:Guptaji%23%40!op@db.rfxacvctwaqckkvbmlud.supabase.co:5432/postgres',
+    connectionString: 'process.env.DATABASE_URL.',
     ssl: { rejectUnauthorized: false }
   });
 
